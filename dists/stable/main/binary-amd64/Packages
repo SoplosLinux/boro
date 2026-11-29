@@ -451,6 +451,28 @@ MD5sum: 8640465456a9eabc29e6f06a526c4c8b
 Description: Live gaming companion for Soplos Linux
  Control GameMode while playing, read and write the configuration of MangoHud, watch the use of the machine and open the games of Steam, Lutris and Heroic, from a small overlay drawn over the game.
 
+Package: soplos-gdm-theme
+Version: 1.0.0
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Breaks: gnome-shell-common (>= 52~)
+Homepage: https://github.com/SoplosLinux/soplos-gdm-theme
+Priority: optional
+Section: gnome
+Filename: pool/main/s/soplos-gdm-theme/soplos-gdm-theme_1.0.0_all.deb
+Size: 545608
+SHA256: 41a795da9939605da3824487d0759e14aa7f0891066ffe953cf11bc1c6623fb2
+SHA1: 8b00a40fb88daca9b4758809300c86fc4c004310
+MD5sum: 507186cca81ccb04709b1bbc1b1fc29e
+Description: Login screen of Soplos Linux Boro
+ The theme of the GNOME login screen (GDM) of Soplos Linux Boro: Orchis Orange
+ Dark Compact with the Soplos background, and its settings.
+ .
+ The theme is part of the file gnome-shell-theme.gresource of GNOME Shell. This
+ package replaces that file with a diversion, so an update of GNOME Shell does
+ not put the stock gray login screen back. It is made for GNOME Shell 51.
+ Build date: 2026-11-29
+
 Package: soplos-grub-editor
 Version: 3.0.0
 Architecture: amd64

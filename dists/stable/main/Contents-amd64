@@ -247,6 +247,9 @@ usr/share/doc/soplos-gaming-panel/screenshots/screenshot02.png	    utils/soplos-
 usr/share/doc/soplos-gaming-panel/screenshots/screenshot03.png	    utils/soplos-gaming-panel
 usr/share/doc/soplos-gaming-panel/screenshots/screenshot04.png	    utils/soplos-gaming-panel
 usr/share/doc/soplos-gaming-panel/screenshots/screenshot05.png	    utils/soplos-gaming-panel
+usr/share/doc/soplos-gdm-theme/README.md.gz	    gnome/soplos-gdm-theme
+usr/share/doc/soplos-gdm-theme/changelog.gz	    gnome/soplos-gdm-theme
+usr/share/doc/soplos-gdm-theme/copyright	    gnome/soplos-gdm-theme
 usr/share/doc/soplos-grub-editor/changelog.gz	    admin/soplos-grub-editor
 usr/share/doc/soplos-grub-editor/copyright	    admin/soplos-grub-editor
 usr/share/doc/soplos-grub-editor/screenshots/screenshot01.png	    admin/soplos-grub-editor
@@ -1212,6 +1215,7 @@ usr/share/ghostty/themes/owl	    utils/ghostty,utils/ghostty-tip
 usr/share/ghostty/themes/traffic	    utils/ghostty,utils/ghostty-tip
 usr/share/ghostty/themes/urban	    utils/ghostty,utils/ghostty-tip
 usr/share/gnome-background-properties/soplos-wallpapers2027.xml	    x11/soplos-wallpapers2027
+usr/share/gnome-shell/gnome-shell-theme.gresource	    gnome/soplos-gdm-theme
 usr/share/gnome-shell/extensions/soplos-gaming-overlay@soplos.org/extension.js	    utils/soplos-gaming-panel
 usr/share/gnome-shell/extensions/soplos-gaming-overlay@soplos.org/metadata.json	    utils/soplos-gaming-panel
 usr/share/icons/Future-cursors/index.theme	    x11/future-soplos-cursors
@@ -94257,6 +94261,8 @@ usr/share/polkit-1/actions/org.soplos.systemservice.policy	    admin/soplos-syst
 usr/share/polkit-1/actions/org.soplos.welcome.policy	    utils/soplos-welcome
 usr/share/polkit-1/rules.d/10-soplos-packagekit.rules	    admin/soplos-release
 usr/share/scx_loader/config.toml	    admin/scx-loader
+usr/share/soplos-gdm-theme/95-gdm-settings	    gnome/soplos-gdm-theme
+usr/share/soplos-gdm-theme/gdm-profile	    gnome/soplos-gdm-theme
 usr/share/soplos-layout-switcher/extensions/forge@jmmaranan.com/LICENSE	    gnome/soplos-layout-switcher
 usr/share/soplos-layout-switcher/extensions/forge@jmmaranan.com/extension.js	    gnome/soplos-layout-switcher
 usr/share/soplos-layout-switcher/extensions/forge@jmmaranan.com/metadata.json	    gnome/soplos-layout-switcher
