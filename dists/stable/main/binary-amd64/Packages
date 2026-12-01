@@ -630,24 +630,24 @@ Description: Soplos Plymouth theme.
  Build date: 2025-12-24
 
 Package: soplos-release
-Version: 1.0.1-2
+Version: 1.0.1-3
 Architecture: all
 Maintainer: Sergi Perich
 Essential: yes
 Replaces: base-files
-Recommends: soplos-grub-theme, future-soplos-cursors, soplos-gdm-theme
+Recommends: branding-soplos, soplos-grub-theme, soplos-wallpapers2027, future-soplos-cursors, soplos-gdm-theme
 Priority: required
 Section: admin
-Filename: pool/main/s/soplos-release/soplos-release_1.0.1-2_all.deb
-Size: 137376
-SHA256: 5b2cfb6b89712d28800226feccbee36ef4bcdfe2c46c5daa39bb6bbccdbb3866
-SHA1: f1ad112d432823cfcd0a9fac9db43c7d74364773
-MD5sum: d0a7830e4b7be511ddc60c9d59953974
+Filename: pool/main/s/soplos-release/soplos-release_1.0.1-3_all.deb
+Size: 137392
+SHA256: 5aaebdf0e308f74650560793f3730ab6d9a31062a67b369d1ba745d96e89c81e
+SHA1: fbbfa07fa4dbdcf972584058ef158cc8565af5a1
+MD5sum: a05c7541bee8c658cb5a143d9a211be2
 Description: Soplos Linux release information
  This package contains release information and version files for Soplos Linux.
  It is essential for operating system identification.
  This is an internal system package and does not provide any user interface.
- This release corresponds to Soplos Linux Boro 2026.11.
+ This release corresponds to Soplos Linux Boro 2026.12.
 
 Package: soplos-repo-selector
 Version: 3.0.0
