@@ -775,18 +775,18 @@ Description: VMware kernel modules builder for Soplos Linux
  vmware.service systemd unit.
 
 Package: soplos-wallpapers2027
-Version: 1.0.0
+Version: 1.0.1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-wallpapers2027/soplos-wallpapers2027_1.0.0_all.deb
-Size: 24704528
-SHA256: 67b2c3c2c8a28adc1ce13626d905eef40feb9620ff7bff364d164e33897ed733
-SHA1: ed9e867a19265b52a8bb1f2373798d9376c622b2
-MD5sum: ea90c6ce5f1213613a636db9003d8ee0
+Filename: pool/main/s/soplos-wallpapers2027/soplos-wallpapers2027_1.0.1_all.deb
+Size: 26081572
+SHA256: 877b9854f4e7193914b67d86d30a45808bbdd3919c8a8ef902d29f5359d43bc2
+SHA1: 1d374a777722a166463ada60c2d4ca3e66ff74e0
+MD5sum: dc75b3ed2dbbf63d3cb62fb4b95307d0
 Description: Soplos Linux 2027 wallpapers
- Extra pack of ten wallpapers in 3840x2160 for Soplos Linux Boro.
+ Extra pack of twelve wallpapers in 3840x2160 for Soplos Linux Boro.
 
 Package: soplos-webapp-manager
 Version: 3.0.0
