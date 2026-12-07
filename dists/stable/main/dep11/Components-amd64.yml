@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/boro/main/media"
-Time: 20261207T181413
+Time: 20261207T205859
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
