@@ -597,20 +597,20 @@ Description: Build and install Linux kernels on Soplos Linux
  Build your own Linux kernel with an assistant, install ready-made kernels from Soplos, Debian, XanMod and Liquorix, see and remove the installed ones, and set up Secure Boot step by step for GRUB, systemd-boot and Limine.
 
 Package: soplos-layout-switcher
-Version: 3.0.0-1
+Version: 3.0.0-2
 Architecture: amd64
-Installed-Size: 7868
+Installed-Size: 7873
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: gnome-shell, pkexec, curl, dconf-cli, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: gnome-shell-extension-dashtodock, gnome-shell-extension-dash-to-panel, gnome-shell-extension-arc-menu, gnome-shell-extension-appindicator, gnome-shell-extension-desktop-icons-ng, gnome-tweaks, flatpak
 Priority: optional
 Section: gnome
-Filename: pool/main/s/soplos-layout-switcher/soplos-layout-switcher_3.0.0-1_amd64.deb
-Size: 3441662
-SHA256: 3f44e6fb5d2138c03ae0795a9d121c668d0c2f8fcb23ae4e671e3c7c1a5c9e04
-SHA1: e96f0d418d6aba9bab0a4a4f1ca1a665091eb53b
-MD5sum: 87beb8511257025a95211e23f52d2269
+Filename: pool/main/s/soplos-layout-switcher/soplos-layout-switcher_3.0.0-2_amd64.deb
+Size: 3443552
+SHA256: bebdfeaf603570c47a9639ca6c1887f8c0972e6242b1781e6ba86abf2ed803ee
+SHA1: 7b29e8ca8e6483f241e2ed34c7aa477b127506c6
+MD5sum: 7ee41046cde7e2cbd5e62d400412739e
 Description: GNOME Shell layout presets for Soplos Linux
  Switches the GNOME Shell desktop between predefined layouts (Soplos, Dock, Tiling and GNOME) by turning the shell extensions each one needs on and off and applying the matching settings.
 
