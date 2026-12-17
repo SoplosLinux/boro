@@ -98553,6 +98553,7 @@ usr/share/soplos-layout-switcher/extensions/openbar@neuromorph/schemas/gschemas.
 usr/share/soplos-layout-switcher/extensions/openbar@neuromorph/schemas/org.gnome.shell.extensions.openbar.gschema.xml	    gnome/soplos-layout-switcher
 usr/share/soplos-limine-theme/background.png	    admin/soplos-limine-theme
 usr/share/soplos-linux-installer/editions/boro.json	    admin/soplos-linux-installer
+usr/share/soplos-linux-installer/editions/sway.json	    admin/soplos-linux-installer
 usr/share/soplos-linux-installer/editions/tyron.json	    admin/soplos-linux-installer
 usr/share/soplos-linux-installer/editions/tyson.json	    admin/soplos-linux-installer
 usr/share/soplos-welcome-live/installer.json	    utils/soplos-welcome-live
